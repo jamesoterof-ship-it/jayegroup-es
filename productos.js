@@ -1250,6 +1250,98 @@ window.PRODUCTOS = [
       precios: [31.49, 49.49, 62.99],
     },
   },
+
+  {
+    /* 21-11-2026 · CUADERNO MÁGICO MONTESSORI (Dropi PRO ES 1065, "Cuaderno mágico de escritura para Niños 4und Español",
+       costo 2,49 € + IVA, stock 5.500 el 21-11). Viene de Portugal (caderno, 2294 edición portuguesa): James 21-11 "vamos a
+       publicarlo en España" + "Si" a copiar su página traducida. Kit ES: 4 cuadernos con surcos (Dibujo, Alfabeto,
+       Matemáticas, Números) con portada "Montessori · Cuaderno Mágico", bolígrafo de tinta que desaparece, recambios y
+       agarre morado. La tinta desaparece en 15-20 min (dato del proveedor). Desde 3 años.
+       Precios aprobados por James 21-11: 19,90 · 28,90 · 38,90 € y anticipado −10 % 17,90 · 25,90 · 34,90 € (corridos
+       5 céntimos para no chocar con las gafas 19,95/28,95/17,95/26,05 en Carmen y el montador).
+       Competencia Biblioteca de Meta ES (21-11): el más barato Altirox 2 kits 2x1 29,95 €; Lunadi 1 kit 25,95 €.
+       🔴 No prometer resultados escolares ni "aprende a escribir en X días". Estilos en cuaderno.css / cuaderno.js. */
+    id: 'cuaderno', unidad: 'uno', promo: 2,
+    dropiId: 1065,
+
+    nombre: 'Cuaderno Mágico Montessori',
+    sub: 'Kit de 4 cuadernos con surcos + bolígrafo de tinta que desaparece',
+    categoria: 'Niños',
+    etiqueta: 'Promoción de Navidad',
+    etiquetaOro: true,
+
+    foto: 'img/cuaderno-real.webp?v=1',
+    fotos: ['img/cuaderno-real.webp?v=1', 'img/cuaderno-paso2.webp?v=1', 'img/cuaderno-hero.webp?v=1'],
+
+    hero: {
+      img: 'img/cuaderno-heroi.webp?v=1',   /* cuaderno.js cambia el héroe de la ficha por el suyo (a pantalla completa) */
+      kicker: 'Promoción de Navidad',
+      titulo: 'Escribe, se borra solo y vuelta a empezar.',
+      sub: 'Los cuadernos con letras y números en relieve guían la mano del niño. La tinta del bolígrafo mágico desaparece en 15-20 minutos y el cuaderno queda listo para practicar otra vez.',
+      datos: [
+        ['envio', 'Envío gratis'],
+        ['reloj', 'En 24-48 h'],
+        ['pago', 'Paga ahora o al recibir'],
+      ],
+    },
+    acento: '#2563EB',
+    botonAlt: '#EC4899',
+
+    desc: 'El Cuaderno Mágico Montessori es un kit de 4 cuadernos con las letras, los números y los dibujos grabados en surcos en el papel. El niño pasa el bolígrafo por dentro del surco y la propia hoja le guía la mano. La tinta del bolígrafo mágico desaparece sola en 15-20 minutos, así que el mismo cuaderno sirve para practicar una y otra vez. Trae los cuadernos de Dibujo, Alfabeto, Matemáticas y Números, el bolígrafo, recambios de tinta y un agarre que enseña a coger bien el bolígrafo.',
+
+    puntos: [
+      '4 cuadernos: Dibujo, Alfabeto, Matemáticas y Números',
+      'Surcos en el papel que guían la mano del niño',
+      'La tinta desaparece en 15-20 min: se usa una y otra vez',
+      'Bolígrafo, recambios y agarre incluidos',
+      'Desde 3 años · un regalo de Navidad que se usa',
+    ],
+
+    formulaRotulo: 'Cómo ayuda',
+    formulaTitulo: 'La hoja guía, el niño practica.',
+    formulaSub: 'Lo que tiene de distinto a un cuaderno normal.',
+    formula: [
+      ['pluma', 'Surcos que guían', 'El bolígrafo entra en el surco y la letra sale bien hecha, sin salirse de la línea.'],
+      ['agua', 'Tinta que desaparece', 'En 15-20 minutos la página queda limpia y lista para repetir.'],
+      ['libro', '4 cuadernos', 'Letras, números, cuentas y dibujo: del primer trazo a las primeras palabras.'],
+      ['escudo', 'Agarre correcto', 'El agarre enseña a coger bien el bolígrafo desde el principio.'],
+    ],
+
+    comparaTitulo: '¿Por qué el cuaderno mágico?',
+    compara: [
+      'Un cuaderno normal se acaba. Este vuelve a quedar en blanco solo.',
+      'Lejos de las pantallas: el niño practica con papel y bolígrafo.',
+      'Cabe en una mochila: sirve en casa, en el coche o de vacaciones.',
+    ],
+
+    preguntas: [
+      { q: '¿Para qué edad es?', a: 'Desde los 3 años. Los más pequeños empiezan por los trazos y los dibujos; los mayores practican letras, números y cuentas.' },
+      { q: '¿De verdad desaparece la tinta?', a: 'Sí. La tinta del bolígrafo mágico desaparece sola en 15-20 minutos y la página vuelve a quedar limpia para practicar otra vez.' },
+      { q: '¿Qué viene en la caja?', a: '4 cuadernos (Dibujo, Alfabeto, Matemáticas y Números), 1 bolígrafo mágico, recambios de tinta y 1 agarre para coger bien el bolígrafo.' },
+      { q: '¿Los cuadernos están en español?', a: 'Sí, es la edición en español.' },
+      { q: '¿Y cuando se acabe la tinta?', a: 'El kit ya trae recambios. Solo hay que cambiar el recambio dentro del bolígrafo.' },
+      { q: '¿Por qué el pack de 2?', a: 'Es el más elegido: uno para cada hijo, o uno para regalar en Navidad a un sobrino o ahijado.' },
+      { q: '¿Cómo pago?', a: 'Como prefieras. Puedes pagar al repartidor cuando lo recibas, o pagar ahora con tarjeta y ahorrar un 10 %: en ese caso el pedido sale con entrega prioritaria en 14 h.' },
+    ],
+
+    fotosResenas: [],
+
+    /* PRECIOS · James 21-11. 'antes' a 0: producto nuevo en España (ley del precio tachado, ver abajo). */
+    packs: [
+      { cant: 1, precio: 19.90, antes: 0, texto: '1 kit' },
+      { cant: 2, precio: 28.90, antes: 0, texto: '2 kits' },
+      { cant: 3, precio: 38.90, antes: 0, texto: '3 kits' },
+    ],
+    popular: 1,
+
+    anticipado: {
+      pct: 10,
+      envio: 'Entrega prioritaria en 14 h',
+      titulo: 'Paga ahora',
+      sub: 'Con entrega prioritaria en 14 h, sin coste. Se paga con tarjeta o PayPal.',
+      precios: [17.90, 25.90, 34.90],
+    },
+  },
 ];
 
 /* ============================================================
@@ -1291,4 +1383,6 @@ window.PRECIOS_APROBADOS = [28.50, 38.50, 48.50, 26.50, 36.50, 46.50,
   /* masajeador cervical mariposa (Dropi PRO 351), aprobados 17-11-2026 (39,99 ya está) y su pago anticipado −10 % */
   27.99, 49.99, 25.19, 35.99, 44.99,
   /* proyector de luces de Navidad exterior (Dropi PRO 2334), aprobados 17-11-2026 (34,99 ya está) y su pago anticipado −10 % */
-  54.99, 69.99, 31.49, 49.49, 62.99];
+  54.99, 69.99, 31.49, 49.49, 62.99,
+  /* cuaderno mágico Montessori (Dropi PRO 1065), aprobados 21-11-2026 y su pago anticipado −10 % */
+  19.90, 28.90, 38.90, 17.90, 25.90, 34.90];
