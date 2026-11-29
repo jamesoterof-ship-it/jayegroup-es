@@ -86,6 +86,25 @@
      catalogo, y la portada del dominio es directamente su ficha.
      Cuando haya mas productos vuelve a servir el ?p=, sin tocar nada. */
   var p = id ? TODOS.find(function (x) { return x.id === id; }) : TODOS[0];
+  /* 29-11 ÂNGULO B: com ?b=1 (anúncios do ângulo B) a ficha usa heroB e puntosB do produto, se existirem. Só muda
+     a imagem de cima, o título e os benefícios; preços, formulário e o resto ficam iguais. */
+  /* Textos e imagem do ângulo B por produto (mesma estrutura do hero de sempre; só muda o conteúdo). */
+  var ANGULO_B = {
+    pulsera: {
+      hero: { img: 'img/hero-pulsera-b.webp?v=1', kicker: 'Já tentou adesivos e pastilhas?', titulo: 'Sem adesivos, sem pastilhas,<br><b>sem sabor estranho.</b>',
+        sub: 'Uma pulseira de pedra vulcânica com íman que se usa no pulso o dia todo: não se cola, não se mastiga. Um lembrete discreto para quando a vontade aparece.' },
+      puntos: ['Não se cola nem se mastiga: usa-se no pulso', 'Lembra-lhe a sua decisão quando a vontade chega', 'Pedra vulcânica natural e um íman discreto', 'Elástica: ajusta-se a qualquer pulso', 'Chega no seu estojo e caixa de oferta'],
+    },
+  };
+  try {
+    window.__ANGULO = /[?&]b=1(&|$)/.test(location.search) ? 'B' : 'A';
+    var _b = p && window.__ANGULO === 'B' ? (p.heroB ? { hero: p.heroB, puntos: p.puntosB } : ANGULO_B[p.id]) : null;
+    if (_b && _b.hero) {
+      p.hero = Object.assign({}, p.hero || {}, _b.hero);
+      if (_b.puntos && _b.puntos.length) p.puntos = _b.puntos;
+      if (_b.hero.kicker) p.etiqueta = _b.hero.kicker;
+    }
+  } catch (e) {}
   var cont = $('prod');
 
   if (!p) {

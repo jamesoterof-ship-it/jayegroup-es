@@ -1284,6 +1284,21 @@ window.PRODUCTOS = [
         ['pago', 'Paga ahora o al recibir'],
       ],
     },
+    /* 29-11 ÁNGULO B (James: "dale"): la misma página con otra "entrada". Con ?b=1 en el enlace (anuncios del ángulo B)
+       cambian SOLO la imagen de arriba, el título y los beneficios; sin ?b=1 se ve todo como siempre (ángulo A). */
+    heroB: {
+      img: 'img/cuaderno-hero-b.webp?v=1',
+      kicker: '¿Le cuesta coger el lápiz? · 3 a 7 años',
+      titulo: 'El surco le lleva la mano.',
+      sub: 'Las letras están grabadas en el papel: el bolígrafo sigue el surco y la mano del niño aprende el trazo sola, sin que tengas que corregirlo.',
+    },
+    puntosB: [
+      'Las letras están grabadas en surcos: el bolígrafo no se sale de la línea',
+      'El niño aprende el trazo solo, sin que tengas que corregirlo',
+      '4 cuadernos: Dibujo, Alfabeto, Matemáticas y Números',
+      'La tinta desaparece en 15-20 min: practica una y otra vez',
+      'Desde 3 años · bolígrafo, recambios y agarre incluidos',
+    ],
     acento: '#2563EB',
     botonAlt: '#EC4899',
 

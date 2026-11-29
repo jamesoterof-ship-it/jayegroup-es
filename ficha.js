@@ -86,6 +86,16 @@
      catalogo, y la portada del dominio es directamente su ficha.
      Cuando haya mas productos vuelve a servir el ?p=, sin tocar nada. */
   var p = id ? TODOS.find(function (x) { return x.id === id; }) : TODOS[0];
+  /* 29-11 ÁNGULO B: con ?b=1 (anuncios del ángulo B) la ficha usa heroB y puntosB del producto, si existen. Solo cambian
+     la imagen de arriba, el título y los beneficios; precios, formulario y el resto quedan iguales. */
+  try {
+    window.__ANGULO = /[?&]b=1(&|$)/.test(location.search) ? 'B' : 'A';
+    if (p && window.__ANGULO === 'B' && p.heroB) {
+      p.hero = Object.assign({}, p.hero || {}, p.heroB);
+      if (p.puntosB && p.puntosB.length) p.puntos = p.puntosB;
+      if (p.heroB.kicker) p.etiqueta = p.heroB.kicker;
+    }
+  } catch (e) {}
   var cont = $('prod');
 
   if (!p) {

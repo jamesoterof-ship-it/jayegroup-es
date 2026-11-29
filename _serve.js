@@ -1,6 +1,6 @@
 /* servidor local solo para revisar la tienda antes de publicar */
 const http = require('http'), fs = require('fs'), path = require('path');
-const RAIZ = __dirname, PORT = 4755;
+const RAIZ = __dirname, PORT = Number(process.env.PORT) || 4755;   /* 29-11: la vista previa del editor manda su propio puerto */
 const TIPOS = { '.html':'text/html; charset=utf-8', '.js':'text/javascript; charset=utf-8',
   '.css':'text/css; charset=utf-8', '.webp':'image/webp', '.png':'image/png',
   '.jpg':'image/jpeg', '.svg':'image/svg+xml', '.json':'application/json', '.ico':'image/x-icon',
