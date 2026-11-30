@@ -91,9 +91,9 @@
   /* Textos e imagem do ângulo B por produto (mesma estrutura do hero de sempre; só muda o conteúdo). */
   var ANGULO_B = {
     pulsera: {
-      hero: { img: 'img/hero-pulsera-b.webp?v=1', kicker: 'Já tentou adesivos e pastilhas?', titulo: 'Sem adesivos, sem pastilhas,<br><b>sem sabor estranho.</b>',
-        sub: 'Uma pulseira de pedra vulcânica com íman que se usa no pulso o dia todo: não se cola, não se mastiga. Um lembrete discreto para quando a vontade aparece.' },
-      puntos: ['Não se cola nem se mastiga: usa-se no pulso', 'Lembra-lhe a sua decisão quando a vontade chega', 'Pedra vulcânica natural e um íman discreto', 'Elástica: ajusta-se a qualquer pulso', 'Chega no seu estojo e caixa de oferta'],
+      hero: { img: 'img/hero-pulsera-b.webp?v=1', kicker: 'Sem promessas de milagre', titulo: 'Isto faz deixar de fumar? Não.<br><b>Faz-lhe lembrar a sua decisão</b> cada vez que a vontade aparece.',
+        sub: 'Uma pulseira de pedra vulcânica com íman, no pulso o dia todo. Quando chega a vontade, toca-lhe, respira e decide. Discreta, elástica, para ele e para ela.' },
+      puntos: ['Não é tratamento nem substitui a sua vontade: é um lembrete que vai consigo', 'Toque no íman quando a vontade aparecer: a pausa que falta entre a vontade e o cigarro', 'Serve para quem não pode com pastilhas nem adesivos', 'Elástica: ajusta-se à maioria dos pulsos de adulto', 'Chega no seu estojo e caixa de oferta, paga na entrega'],
     },
   };
   try {

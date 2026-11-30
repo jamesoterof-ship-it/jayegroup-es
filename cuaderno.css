@@ -60,6 +60,8 @@ body.p-caderno #prod .sub2, body.p-caderno .cm-lead { font-size: 16.5px; line-he
 body.p-caderno .cm-heroi { position: relative; overflow: hidden; background: var(--cm-fundo); }
 body.p-caderno .cm-heroi__img { display: block; width: 100%; height: auto; aspect-ratio: 1000 / 1500; object-fit: cover; }
 body.p-caderno .cm-heroi__txt { position: absolute; top: 0; left: 0; right: 0; z-index: 2; padding: 20px 18px 0; }
+/* 29-11 ángulo B: la foto no tiene cielo vacío, el título va ARRIBA de la foto y no tapa el kit */
+body.p-caderno .cm-heroi--b .cm-heroi__txt { position: static; padding: 18px 18px 16px; }
 body.p-caderno .cm-heroi__kicker { display: inline-flex; align-items: center; gap: 7px; padding: 7px 13px 6px; border-radius: 999px;
   background: var(--cm-amar); color: var(--cm-tinta); font: 700 13px/1 var(--cm-tit); border: 3px solid var(--cm-cartao); box-shadow: var(--cm-barro); }
 body.p-caderno .cm-heroi__kicker svg { width: 15px; height: 15px; fill: var(--cm-cartao); }

@@ -55,17 +55,16 @@
 
   /* ---- HÉROE · la escena entera, el título encima y la tinta que se escribe y desaparece ---- */
   /* 29-11 ÁNGULO B (James: "dale"): con ?b=1 en el enlace (anuncios del ángulo B) el héroe cambia de imagen, etiqueta y título:
-     "el surco le lleva la mano", para padres de niños a los que les cuesta coger el lápiz. Sin ?b=1 queda el de siempre. */
+     "¿Tu hijo aún no escribe su nombre?" (29-11, frases de las clientas).  Sin ?b=1 queda el de siempre. */
   var B = false; try { B = /[?&]b=1(&|$)/.test(location.search); } catch (e) {}
   function heroi() {
-    if (B) return '<section class="cm-heroi">'
-      + '<img class="cm-heroi__img" src="img/cuaderno-hero-b.webp?v=1" alt="Vista desde arriba de una mesa de cocina: la mano de un niño con el agarre morado termina de escribir su nombre dentro de los surcos del cuaderno; al lado, los cuatro cuadernos mágicos Montessori, los recambios, una mochila y un estuche" width="1000" height="1500" fetchpriority="high">'
+    if (B) return '<section class="cm-heroi cm-heroi--b">'
       + '<div class="cm-heroi__txt">'
-      +   '<span class="cm-heroi__kicker">' + svg('<path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/>') + '¿Le cuesta coger el lápiz? · 3 a 7 años</span>'
-      +   '<h1 class="cm-heroi__h1 hCas" aria-label="El surco le lleva la mano.">'
-      +     letras([['El surco'], null, ['le lleva', true], null, ['la mano.']], 'hCas__l') + '</h1>'
-      +   '<div class="cm-tinta" aria-hidden="true"><svg viewBox="0 0 220 64"><text x="4" y="48">a b c</text></svg><span>… y la tinta desaparece</span></div>'
+      +   '<span class="cm-heroi__kicker">' + svg('<path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/>') + 'De 3 a 6 años · antes del cole</span>'
+      +   '<h1 class="cm-heroi__h1 hCas" aria-label="¿Tu hijo aún no escribe su nombre?">'
+      +     letras([['¿Tu hijo'], null, ['aún no escribe', true], null, ['su nombre?']], 'hCas__l') + '</h1>'
       + '</div>'
+      + '<img class="cm-heroi__img" src="img/cuaderno-hero-b.webp?v=1" alt="Vista desde arriba de una mesa de cocina: la mano de un niño con el agarre morado termina de escribir su nombre dentro de los surcos del cuaderno; al lado, los cuatro cuadernos mágicos Montessori, los recambios, una mochila y un estuche" width="1000" height="1500" fetchpriority="high">'
       + '</section>'
       + '<div class="cm-heroi__datos">'
       +   '<div><b>4</b><span>cuadernos</span></div>'
