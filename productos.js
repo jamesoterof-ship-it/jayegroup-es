@@ -1370,7 +1370,8 @@ window.PRODUCTOS = [
        29,99/39,99/49,99; Portlam 1/2/3 a 29,99/39,99/49,99. Nadie da 10.
        promoRef: el tachado de la promoción del pack de 10 es comprar el pack de 4 + el de 6 por separado (24,90 + 32,90 =
        57,80 €), dos precios que se aplican HOY en esta misma página (ley 7/1996 art. 20, ver abajo). */
-    id: 'desatascador', unidad: 'uno', promo: 10, promoRef: 57.80,
+    /* notaArriba: estrellas y nota real arriba en la portada (James 02-12 "las estrellas deben ir arriba"; nota 4,85 con 106 opiniones) */
+    id: 'desatascador', unidad: 'uno', promo: 10, promoRef: 57.80, notaArriba: true,
     dropiId: 1925,
 
     nombre: 'Desatascador en Polvo',
