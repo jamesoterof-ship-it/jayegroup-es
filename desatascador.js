@@ -91,6 +91,8 @@
 
   function compra() {
     return '<section class="dp-sec dp-compra">'
+      /* 02-12 James "le hace falta imágenes" → el pack de 6 (el más pedido) arriba de la compra */
+      + '<div class="dp-wrap"><div class="dp-foto dp-rev" style="margin-bottom:24px"><img src="img/desatascador-pack6.webp?v=1" alt="Pack de 6 botes del desatascador en polvo a 32,90 €, envío gratis y pago al recibir" width="900" height="900" loading="lazy"></div></div>'
       + '<div class="dp-wrap dp-compra-grid">'
       +   '<div class="dp-frasco-caja">'
       +     '<img src="img/desatascador-bote.webp?v=1" alt="Bote del desatascador en polvo Sink &amp; Drain Cleaner" width="1000" height="1500">'
@@ -155,6 +157,8 @@
       + '<div class="dp-wrap">'
       +   '<span class="dp-rot">Dónde lo usas</span>'
       +   '<h2 class="dp-h2">Un solo polvo <em>para toda la casa.</em></h2>'
+      /* 02-12 James "le hace falta imágenes" → escena del bote en el baño, sin letras */
+      +   '<div class="dp-foto dp-rev" style="margin:6px 0 20px"><img src="img/desatascador-bano.webp?v=1" alt="Bote del desatascador en polvo junto al lavabo de un baño limpio con el agua bajando por el desagüe" width="900" height="900" loading="lazy"></div>'
       +   '<p class="dp-pista">Pasa el dedo por las tarjetas</p>'
       +   '<div class="dp-grid">' + t.map(function (x, i) {
             return '<button type="button" class="dp-tar dp-rev" style="--i:' + i + '"><span class="dp-tar-ico">' + x[0] + '</span><b>' + x[1] + '</b><span>' + x[2] + '</span></button>';
@@ -172,8 +176,9 @@
       +   '<div class="dp-fichas">'
       +     '<figure class="dp-fi dp-rev"><div class="dp-fi-foto"><img src="img/desatascador-cocina.webp?v=1" alt="Antes y después: fregadero sucio y con el desagüe lento, y el mismo fregadero limpio con el agua bajando" width="900" height="900" loading="lazy"><span class="dp-telon dp-t1"></span><span class="dp-telon dp-t2"></span></div>'
       +       '<figcaption><span class="dp-rot">Cocina</span><b>De lento y con olor, a bajar de golpe</b><p>La grasa se endurece dentro de la tubería y un día ya no baja nada. El oxígeno activo la suelta sin alambres y sin desmontar el sifón.</p></figcaption></figure>'
-      +     '<figure class="dp-fi dp-rev"><div class="dp-fi-foto"><img src="img/desatascador-ducha.webp?v=1" alt="Antes y después: desagüe de la ducha atascado con pelo, y una mujer sonriente con el bote junto al lavabo limpio" width="900" height="900" loading="lazy"><span class="dp-telon dp-t1"></span><span class="dp-telon dp-t2"></span></div>'
-      +       '<figcaption><span class="dp-rot">Baño</span><b>El pelo y el jabón se van solos</b><p>Lo que se enreda en la rejilla de la ducha y ni con la mano sale, se disuelve y se va con el aclarado.</p></figcaption></figure>'
+      /* 02-12 James "repites dos veces el antes y después" → en lugar del antes/después de la ducha, el producto en uso */
+      +     '<figure class="dp-fi dp-rev"><div class="dp-fi-foto"><img src="img/desatascador-uso.webp?v=1" alt="Una mano echa el polvo del bote en el desagüe del fregadero y empieza a salir espuma" width="900" height="900" loading="lazy"><span class="dp-telon dp-t1"></span><span class="dp-telon dp-t2"></span></div>'
+      +       '<figcaption><span class="dp-rot">En uso</span><b>Lo echas y empieza a hacer espuma</b><p>Con el agua caliente el oxígeno activo burbujea dentro de la tubería y suelta la grasa, el pelo y el jabón pegados, sin desmontar nada.</p></figcaption></figure>'
       +   '</div>'
       + '</div>'
       + '</section>';
