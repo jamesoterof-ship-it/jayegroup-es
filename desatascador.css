@@ -54,6 +54,11 @@ body.p-desentupidor #prod > .dp-oculto{display:none !important}
 @keyframes dp-sube{0%{opacity:0;transform:translate3d(0,0,0) scale(var(--s))}10%{opacity:.9}100%{opacity:0;transform:translate3d(12px,-60vh,0) scale(calc(var(--s)*.6))}}
 .p-desentupidor .dp-sobre{position:absolute;left:0;right:0;top:0;z-index:2;padding:22px 20px 0}
 .p-desentupidor .dp-hero .dp-rot{color:var(--cian2);font-size:12px;margin-bottom:8px}
+/* 02-12 James: "las estrellas de calificación deben ir arriba" */
+.p-desentupidor .dp-nota{display:inline-flex;align-items:center;gap:7px;margin:0 0 10px;text-decoration:none;color:#fff;font-family:var(--ff);font-size:13px;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.p-desentupidor .dp-nota .dp-st{color:var(--amar);font-size:17px;letter-spacing:1px}
+.p-desentupidor .dp-nota .dp-st i{font-style:normal;color:rgba(255,255,255,.35)}
+.p-desentupidor .dp-nota b{font-weight:800;font-size:15px}
 .p-desentupidor .dp-h1{margin:0 0 8px;font-family:var(--disp);font-weight:900;font-size:clamp(36px,10.2vw,62px);line-height:.9;letter-spacing:.005em;text-transform:uppercase;color:#fff;text-shadow:0 2px 22px rgba(0,0,0,.75),0 0 4px rgba(0,0,0,.5)}
 .p-desentupidor .dp-h1 .dp-ln{display:block;overflow:hidden;padding:.12em 0 .06em;margin-top:-.12em}
 .p-desentupidor .dp-h1 .dp-pal{display:inline-block}

@@ -42,12 +42,25 @@
     }).join(' ');
   }
 
+  /* 02-12 James: "las estrellas de calificación deben ir arriba" → nota y número de opiniones REALES (las de resenas.js) */
+  function estrellas() {
+    var R = (window.RESENAS || []).filter(function (r) { return String(r.producto || '').toLowerCase() === 'desatascador en polvo'; });
+    /* apagadas hasta que James decida cómo llegar a su nota mínima (4,5; él pide 4,8) con opiniones REALES */
+    if (!R.length || !P.notaArriba) return '';
+    var prom = R.reduce(function (s, r) { return s + (+r.estrellas || 0); }, 0) / R.length;
+    var llenas = Math.round(prom);
+    return '<a class="dp-nota dp-casc" style="--d:.05s" href="#resenas"><span class="dp-st" aria-hidden="true">'
+      + '★★★★★'.slice(0, llenas) + '<i>' + '★★★★★'.slice(llenas) + '</i></span>'
+      + '<b>' + prom.toFixed(1).replace('.', ',') + '</b><span>(' + R.length + ' opiniones)</span></a>';
+  }
+
   function heroi() {
     return '<section class="dp-hero" id="inicio">'
       + '<div class="dp-hero-foto">'
       +   '<img src="img/desatascador-heroe.webp?v=1" alt="Bote del desatascador en polvo junto al desagüe de un fregadero con el agua burbujeando" width="1000" height="1500" fetchpriority="high">'
       +   '<div class="dp-burbujas" aria-hidden="true"></div>'
       +   '<div class="dp-sobre">'
+      +     estrellas()
       +     '<span class="dp-rot dp-casc" style="--d:.1s">Oxígeno activo · sin fontanero · sin sosa cáustica</span>'
       +     '<h1 class="dp-h1">'
       +       '<span class="dp-ln">' + pal('La tubería atascada,', 0.25) + '</span>'
@@ -243,7 +256,8 @@
     var antes = prod.firstElementChild;
     /* 02-12 James: "no me armes videos con imágenes" + "¿dónde está el video?" → va el MISMO vídeo real de la DRAINPRO de Chile
        (img/dp-producto.mp4: un señor con el bote), como en Chile */
-    var todas = nodos(heroi() + cifras() + compra() + passos() + cambio() + usos() + formula() + video() + compara());
+    /* 02-12 James: "esta sección [cómo se usa] debe ir antes de la promoción" → pasos antes de la compra 4/6/10 */
+    var todas = nodos(heroi() + cifras() + passos() + compra() + cambio() + usos() + formula() + video() + compara());
     todas.forEach(function (n) { prod.insertBefore(n, antes); });
 
     /* opiniones → garantía + preguntas → pedido, como en Chile */
