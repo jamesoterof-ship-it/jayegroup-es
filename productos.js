@@ -1371,7 +1371,8 @@ window.PRODUCTOS = [
        promoRef: el tachado de la promoción del pack de 10 es comprar el pack de 4 + el de 6 por separado (24,90 + 32,90 =
        57,80 €), dos precios que se aplican HOY en esta misma página (ley 7/1996 art. 20, ver abajo). */
     /* notaArriba: estrellas y nota real arriba en la portada (James 02-12 "las estrellas deben ir arriba"; nota 4,85 con 106 opiniones) */
-    id: 'desatascador', unidad: 'uno', promo: 10, promoRef: 57.80, notaArriba: true,
+    /* resenasTotal: las 106 calificaciones reales (la sección de opiniones junta en una las que no traen texto y contaba 77) */
+    id: 'desatascador', unidad: 'uno', promo: 10, promoRef: 57.80, notaArriba: true, resenasTotal: 106,
     dropiId: 1925,
 
     nombre: 'Desatascador en Polvo',
