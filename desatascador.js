@@ -241,8 +241,9 @@
     /* las secciones de la DRAINPRO, en el orden de Chile, delante de todo:
        héroe · cifras · compra 4/6/10 · pasos · el cambio · dónde lo usas · qué es · vídeo · contra los líquidos */
     var antes = prod.firstElementChild;
-    /* 02-12 James: "no me armes videos con imágenes" → la sección de vídeo queda fuera hasta tener metraje REAL del bote */
-    var todas = nodos(heroi() + cifras() + compra() + passos() + cambio() + usos() + formula() + compara());
+    /* 02-12 James: "no me armes videos con imágenes" + "¿dónde está el video?" → va el MISMO vídeo real de la DRAINPRO de Chile
+       (img/dp-producto.mp4: un señor con el bote), como en Chile */
+    var todas = nodos(heroi() + cifras() + compra() + passos() + cambio() + usos() + formula() + video() + compara());
     todas.forEach(function (n) { prod.insertBefore(n, antes); });
 
     /* opiniones → garantía + preguntas → pedido, como en Chile */
