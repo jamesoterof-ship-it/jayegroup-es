@@ -1357,6 +1357,103 @@ window.PRODUCTOS = [
       precios: [17.90, 25.90, 34.90],
     },
   },
+
+  {
+    /* 02-12-2026 · DESATASCADOR EN POLVO (Dropi PRO ES 1925 "Limpiadores de Desagües Potente 110G", costo 1,49 € + IVA =
+       1,80 €, stock 21.728 el 02-12). Es el mismo bote "Sink & Drain Cleaner · VALUE PACK!" que en Chile se vende como DRAINPRO
+       y en Portugal como desentupidor. James 02-12: "el del desagüe... teníamos una página en Chile, búscala para que la hagas
+       igual" + "si autorizo" a copiar la del desentupidor PT traducida → diseño DRAINPRO (desatascador.css + desatascador.js).
+       Dropdata ES 14 d: 1.215 vendidos, 21/21 días con venta, 604 → 554 → 661 por semana.
+       PRECIOS aprobados por James 02-12 ("vamos con el"): 4 botes 24,90 · 6 botes 32,90 · 10 botes 44,90 €; anticipado −10 %
+       22,40 · 29,60 · 40,40 € ("si autorizo"). Competencia Biblioteca de Meta ES (02-12): el más barato Toy Store (toystorees.com,
+       mismo bote 110 g) 3 botes 24,90 / 6 botes 39,80; Montalvo y Velofy 3 por 29,90-29,99; PowerPipe y Beviva 2/4/6 a
+       29,99/39,99/49,99; Portlam 1/2/3 a 29,99/39,99/49,99. Nadie da 10.
+       promoRef: el tachado de la promoción del pack de 10 es comprar el pack de 4 + el de 6 por separado (24,90 + 32,90 =
+       57,80 €), dos precios que se aplican HOY en esta misma página (ley 7/1996 art. 20, ver abajo). */
+    id: 'desatascador', unidad: 'uno', promo: 10, promoRef: 57.80,
+    dropiId: 1925,
+
+    nombre: 'Desatascador en Polvo',
+    sub: 'Oxígeno activo · desatasca tuberías y desagües en 20 minutos',
+    categoria: 'Hogar',
+    etiqueta: 'Nuevo en España',
+    etiquetaOro: true,
+
+    foto: 'img/desatascador-bote.webp?v=1',
+    fotos: ['img/desatascador-bote.webp?v=1', 'img/desatascador-cocina.webp?v=1', 'img/desatascador-ducha.webp?v=1'],
+
+    hero: {
+      img: 'img/desatascador-heroe.webp?v=1',   /* desatascador.js cambia el héroe de la ficha por el de la DRAINPRO */
+      kicker: 'Oxígeno activo · sin fontanero · sin sosa cáustica',
+      titulo: 'La tubería atascada, desatascada en 20 minutos.',
+      sub: 'Echas el polvo, añades agua caliente y el agua vuelve a bajar. Fregadero, ducha, lavabo e inodoro.',
+      datos: [
+        ['envio', 'Envío gratis'],
+        ['reloj', 'En 24-48 h'],
+        ['pago', 'Paga al recibir'],
+      ],
+    },
+    acento: '#22C8E6',
+    botonAlt: '#FFD21F',
+
+    desc: 'El Desatascador en Polvo desatasca el fregadero, la ducha, el lavabo y el inodoro sin llamar al fontanero. Es oxígeno activo: con el agua caliente libera presión y calor controlados que sueltan la grasa, el pelo, el papel y los restos de comida pegados en la tubería. No es corrosivo, así que no estropea tuberías de PVC, metal ni cobre, y no deja el olor a químico de los desatascadores líquidos. Cada bote trae 110 g.',
+
+    puntos: [
+      'Desatasca en 20-30 minutos',
+      'Oxígeno activo: sin sosa cáustica',
+      'Seguro para PVC, metal y cobre',
+      'Fregadero, ducha, lavabo e inodoro',
+      'Quita el mal olor de raíz',
+    ],
+
+    formulaRotulo: 'Qué es',
+    formulaTitulo: 'No es sosa cáustica: es oxígeno activo.',
+    formulaSub: 'Lo que pasa cuando añades el agua caliente.',
+    formula: [
+      ['agua', 'Oxígeno activo', 'Con el agua caliente libera presión y calor que sueltan lo que está pegado.'],
+      ['escudo', 'No corrosivo', 'Seguro para tuberías de PVC, metal y cobre. No deforma el plástico.'],
+      ['rayo', 'En 20 minutos', 'Echas, esperas y aclaras: el agua vuelve a bajar.'],
+      ['casa', 'Para toda la casa', 'Cocina, ducha, lavabo e inodoro con el mismo polvo.'],
+    ],
+
+    comparaTitulo: 'Contra los desatascadores líquidos',
+    compara: [
+      'Disuelve grasa, pelo, papel y restos de comida.',
+      'No es corrosivo: no estropea las tuberías.',
+      'Un bote por desagüe, guardado para la próxima vez.',
+    ],
+
+    preguntas: [
+      { q: '¿En cuánto tiempo desatasca?', a: 'En la mayoría de los casos el desagüe queda libre 20 a 30 minutos después de aplicarlo. Si el atasco es fuerte, repite la aplicación.' },
+      { q: '¿Estropea las tuberías?', a: 'No. No es corrosivo: es seguro para tuberías de PVC, metal y cobre. No deforma el plástico ni estropea las juntas.' },
+      { q: '¿Dónde lo puedo usar?', a: 'En el fregadero, el lavabo, la ducha, la bañera y el inodoro. Sirve para atascos de grasa, pelo, papel y restos de comida.' },
+      { q: '¿Cómo se usa?', a: 'Echa de 50 a 100 g de polvo en el desagüe seco, añade una taza de agua caliente (unos 60 °C, sin hervir) y espera 20-30 minutos. Después aclara con agua del grifo.' },
+      { q: '¿Cuánto rinde un bote?', a: 'Cada bote trae 110 g: da para una aplicación en un desagüe muy atascado o dos de mantenimiento. Por eso compensan los packs: un bote para cada desagüe de la casa y otros guardados para la próxima vez.' },
+      { q: '¿Cómo pago?', a: 'Como prefieras. Puedes pagar al repartidor cuando lo recibas, o pagar ahora con tarjeta y ahorrar un 10 %: en ese caso el pedido sale con entrega prioritaria en 14 h.' },
+    ],
+
+    fotosResenas: [],
+    antesDespues: 'img/desatascador-tuberia.webp?v=1',
+    antesDespuesSub: 'La misma tubería por dentro: atascada de grasa, y 20 minutos después de una aplicación.',
+
+    /* PRECIOS · James 02-12. 'antes' a 0: producto nuevo en España (ley del precio tachado, ver abajo). El de 6 es el más pedido. */
+    packs: [
+      { cant: 4, precio: 24.90, antes: 0, texto: '4 botes' },
+      { cant: 6, precio: 32.90, antes: 0, texto: '6 botes' },
+      /* 02-12 James "si" al "Ahorra 22 %" como en Chile: tachado 57,80 € = pack de 4 + pack de 6 comprados por separado,
+         dos precios que se aplican HOY en esta misma página (único tachado real; ley 7/1996 art. 20). */
+      { cant: 10, precio: 44.90, antes: 57.80, texto: '10 botes' },
+    ],
+    popular: 1,
+
+    anticipado: {
+      pct: 10,
+      envio: 'Entrega prioritaria en 14 h',
+      titulo: 'Paga ahora',
+      sub: 'Con entrega prioritaria en 14 h, sin coste. Se paga con tarjeta o PayPal.',
+      precios: [22.40, 29.60, 40.40],
+    },
+  },
 ];
 
 /* ============================================================
@@ -1400,4 +1497,6 @@ window.PRECIOS_APROBADOS = [28.50, 38.50, 48.50, 26.50, 36.50, 46.50,
   /* proyector de luces de Navidad exterior (Dropi PRO 2334), aprobados 17-11-2026 (34,99 ya está) y su pago anticipado −10 % */
   54.99, 69.99, 31.49, 49.49, 62.99,
   /* cuaderno mágico Montessori (Dropi PRO 1065), aprobados 21-11-2026 y su pago anticipado −10 % */
-  19.90, 28.90, 38.90, 17.90, 25.90, 34.90];
+  19.90, 28.90, 38.90, 17.90, 25.90, 34.90,
+  /* desatascador en polvo (Dropi PRO 1925), aprobados 02-12-2026 ("vamos con el") y su pago anticipado −10 % ("si autorizo") */
+  24.90, 32.90, 44.90, 22.40, 29.60, 40.40];
