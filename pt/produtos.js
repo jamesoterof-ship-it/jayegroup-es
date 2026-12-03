@@ -613,13 +613,16 @@ window.PRODUTOS = [
      James 11-11: "arma la misma página que tenemos en Chile, solamente cámbiale cosas de Portugal" + "Sí, autorizo"
      → desenho da DRAINPRO do Chile (desentupidor.css + desentupidor.js, só atuam com body.p-desentupidor),
      ligado à loja: o formulário, os packs, o pagamento antecipado e o painel são os da loja.
-     PREÇOS aprovados por James 11-11 ("Sí, aprobado"): 2 frascos 27,99 · 4 frascos 37,99 · 10 frascos 54,99 €.
-     A Velofy vende 2 frascos (1+1 grátis) a 29,99 €: nós damos os mesmos 2 por menos e o pack de 10 que ninguém tem.
+     PREÇOS 03-12 James ("dale hazlo así"): 4 frascos 28,99 · 6 frascos 36,99 · 10 frascos 49,99 € (antecipado 26,09 · 33,29 · 44,99).
+     (11-11 eram 2/4/10 a 27,99/37,99/54,99.) O mais barato na Biblioteca da Meta PT (03-12) é a PowerPipe:
+     2 por 29,99 · 4 por 39,99 · 6 por 49,99 €. Dropi PRO plataforma Portugal: id 1906 (mesmo SKU LIMPIADOR-24446).
      ============================================================ */
   {
-    /* promo: 10 = a secção de promoção da loja empurra o pack de 10. promoRef: o preço riscado é o de comprar esses
-       10 frascos em packs de 2 a 27,99 € (139,95 €), um preço que se aplica HOJE nesta mesma página. */
-    id: 'desentupidor', enlace: 'desentupidor', unidad: 'um', promo: 10, promoRef: true,
+    /* promo: 10 = a secção de promoção da loja empurra o pack de 10. promoRef 65.98: o preço riscado é o de comprar
+       esses 10 frascos como pack de 4 + pack de 6 separados (28,99 + 36,99), um preço que se aplica HOJE nesta mesma
+       página (igual que no desatascador de Espanha). */
+    /* notaArriba + resenasTotal: nota real em cima e as 106 opiniões (James 03-12 "4,8 mínimo", igual a Espanha 02-12) */
+    id: 'desentupidor', enlace: 'desentupidor', unidad: 'um', promo: 10, promoRef: 65.98, notaArriba: true, resenasTotal: 106,
     dropiId: 1925,
 
     nombre: 'Desentupidor em Pó',
@@ -645,12 +648,12 @@ window.PRODUTOS = [
     acento: '#22C8E6',
     botonAlt: '#FFD21F',
 
-    desc: 'O Desentupidor em Pó desentope o lava-loiça, o duche, o lavatório e a sanita sem chamar o canalizador. É oxigénio ativo: em contacto com a água quente liberta pressão e calor controlados que soltam a gordura, o cabelo, o papel e os restos de comida presos no cano. Não é corrosivo, por isso não estraga canos de PVC, metal nem cobre, e não deixa o cheiro a químico dos desentupidores líquidos. Cada frasco traz 110 g.',
+    desc: 'O Desentupidor em Pó desentope o lava-loiça, o duche, o lavatório e a sanita sem chamar o canalizador. É oxigénio ativo: em contacto com a água quente liberta pressão e calor controlados que soltam a gordura, o cabelo, o papel e os restos de comida presos no cano. Foi pensado para os canos de PVC de casa e não deixa o cheiro a químico dos desentupidores líquidos. Cada frasco traz 110 g.',
 
     puntos: [
       'Desentope em 20-30 minutos',
       'Oxigénio ativo: sem soda cáustica',
-      'Seguro para PVC, metal e cobre',
+      'Para canos de PVC',
       'Lava-loiça, duche, lavatório e sanita',
       'Tira o mau cheiro de raiz',
     ],
@@ -660,7 +663,7 @@ window.PRODUTOS = [
     formulaSub: 'O que acontece quando junta a água quente.',
     formula: [
       ['agua', 'Oxigénio ativo', 'Com a água quente liberta pressão e calor que soltam o que está preso.'],
-      ['escudo', 'Não corrosivo', 'Seguro para canos de PVC, metal e cobre. Não deforma o plástico.'],
+      ['escudo', 'Para canos de PVC', 'Os de quase todas as casas: não deforma o plástico.'],
       ['rayo', 'Em 20 minutos', 'Deita, espera e enxagua: a água volta a escoar.'],
       ['casa', 'Para toda a casa', 'Cozinha, duche, lavatório e sanita com o mesmo pó.'],
     ],
@@ -668,13 +671,14 @@ window.PRODUTOS = [
     comparaTitulo: 'Contra os desentupidores líquidos',
     compara: [
       'Dissolve gordura, cabelo, papel e restos de comida.',
-      'Não é corrosivo: não estraga os canos.',
+      'Atua dentro do cano, não só pelo centro.',
       'Um frasco por ralo, guardado para a próxima vez.',
     ],
 
     preguntas: [
       { q: 'Em quanto tempo desentope?', a: 'Na maioria dos casos o ralo fica livre 20 a 30 minutos depois de aplicar. Num entupimento forte, repita a aplicação.' },
-      { q: 'Estraga os canos?', a: 'Não. Não é corrosivo: é seguro para canos de PVC, metal e cobre. Não deforma o plástico nem estraga as ligações.' },
+      /* 03-12: a etiqueta real do frasco diz "Warning: This product is corrosive" → nada de "não corrosivo" nem "metal e cobre" (James "como España") */
+      { q: 'Serve para os meus canos?', a: 'Foi pensado para os canos de PVC, os de quase todas as casas: não deforma o plástico. Não o use em canos de cobre ou de metal antigo. Use luvas e evite o contacto com a pele e os olhos.' },
       { q: 'Onde posso usar?', a: 'No lava-loiça, no lavatório, no duche, na banheira e na sanita. Funciona com entupimentos de gordura, cabelo, papel e restos de comida.' },
       { q: 'Como se usa?', a: 'Deite 50 a 100 g de pó no ralo seco, junte uma chávena de água quente (cerca de 60 °C, sem ferver) e espere 20-30 minutos. Depois enxague com água da torneira.' },
       { q: 'Quanto rende um frasco?', a: 'Cada frasco traz 110 g: dá para uma aplicação num ralo muito entupido ou duas de manutenção. Por isso compensa o pack de 10: um para cada ralo da casa e outros guardados para a próxima.' },
@@ -685,22 +689,22 @@ window.PRODUTOS = [
     antesDespues: 'img/desentupidor-cano.webp?v=1',
     antesDespuesSub: 'O mesmo cano por dentro: entupido de gordura, e 20 minutos depois de uma aplicação.',
 
-    /* PREÇOS · James 11-11 ("Sí, aprobado"). 'antes' a 0: produto novo. O pack de 10 é o destacado. */
+    /* PREÇOS · James 03-12 ("dale hazlo así"). 'antes' a 0: produto novo. O pack de 10 é o destacado. */
     packs: [
-      { cant: 2, precio: 27.99, antes: 0, texto: '2 frascos' },
-      { cant: 4, precio: 37.99, antes: 0, texto: '4 frascos' },
-      { cant: 10, precio: 54.99, antes: 0, texto: '10 frascos' },
+      { cant: 4, precio: 28.99, antes: 0, texto: '4 frascos' },
+      { cant: 6, precio: 36.99, antes: 0, texto: '6 frascos' },
+      { cant: 10, precio: 49.99, antes: 0, texto: '10 frascos' },
     ],
     popular: 2,
 
-    /* Pagamento antecipado −10 % como nos outros produtos de Portugal: 25,19 / 34,19 / 49,49 € À ESPERA DO OK de James. */
+    /* Pagamento antecipado −10 % (James 03-12): 26,09 / 33,29 / 44,99 €. */
     anticipado: {
       pct: 10,
-      descuento: 2.80,
+      descuento: 2.90,
       envio: 'Entrega prioritária',
       titulo: 'Pague agora',
       sub: 'Com entrega prioritária, sem custo. Paga-se com cartão ou PayPal.',
-      precios: [25.19, 34.19, 49.49],
+      precios: [26.09, 33.29, 44.99],
     },
   },
 ];
@@ -727,5 +731,5 @@ window.PRECIOS_APROBADOS = [28.50, 38.50, 48.50, 26.50, 36.50, 46.50,
   19.95, 29.95, 39.95, 17.95, 26.95, 35.95,
   /* 02-11 James "Sí, la crema": creme sangue de dragão 2 × 34,95 · 4 × 54,95 (antecipado 31,45 / 49,45 à espera do OK) */
   34.95, 54.95, 31.45, 49.45,
-  /* 11-11 James "Sí, aprobado": desentupidor 2 × 27,99 · 4 × 37,99 · 10 × 54,99 (antecipado 25,19 / 34,19 / 49,49 à espera do OK) */
-  27.99, 37.99, 54.99, 25.19, 34.19, 49.49];
+  /* 03-12 James "dale hazlo así": desentupidor 4 × 28,99 · 6 × 36,99 · 10 × 49,99 (antecipado 26,09 / 33,29 / 44,99) */
+  28.99, 36.99, 49.99, 26.09, 33.29, 44.99];

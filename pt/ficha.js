@@ -386,6 +386,8 @@
     try { console.warn('[resenas] "' + p.nombre + '" no tiene opiniones propias en resenas.js: no se muestra ninguna.'); } catch (e) {}
     mias = [];
   }
+  /* 03-12: copia ANTES de quitar repetidas, para que las barras cuenten las reales (sin esto el 3★ salía 6 y eran 5) */
+  var miasTodas = mias.slice();
   /* sin repetir el mismo texto: salian dos resenas identicas seguidas */
   var textos = {};
   mias = mias.filter(function (r) {
@@ -506,8 +508,11 @@
     var unidad = p.packs[0] && p.packs[0].cant === 1 ? p.packs[0].precio : 0;
     /* 25-10 crema: no se vende suelta (arranca en 2). Con `promoRef: true` la referencia es el pack de entrada vigente
        (2 cremas a 28,95 €): 4 cremas = dos packs de 2 = 57,90 €, un precio que se aplica HOY en esta misma página. */
-    if (!unidad && p.promoRef && p.packs[0]) unidad = p.packs[0].precio / p.packs[0].cant;
+    if (!unidad && p.promoRef === true && p.packs[0]) unidad = p.packs[0].precio / p.packs[0].cant;
     var antes = unidad ? +(unidad * k.cant).toFixed(2) : 0;
+    /* 03-12 desentupidor (como o desatascador de Espanha): com `promoRef` NÚMERO o riscado é esse preço exato, e tem de
+       poder comprar-se HOJE nesta mesma página (10 frascos = pack de 4 + pack de 6 separados: 28,99 + 36,99 = 65,98 €). */
+    if (!unidad && typeof p.promoRef === 'number') antes = p.promoRef;
     if (!antes || antes <= k.precio) return '';   // sin referencia real, no se tacha nada
     var off = Math.round((1 - k.precio / antes) * 100);
     var ahorra = +(antes - k.precio).toFixed(2);
@@ -586,12 +591,15 @@
   }
   /* Resenas con el molde de NAD+: puntuacion grande, barras por estrella,
      boton de escribir, sello Verificado y carrusel automatico abajo. */
+  /* 03-12: si el total es justo el de las opiniones escritas, las barras van con la cuenta real, sin reescalar */
+  var exactas = mias.length && totalRs === miasTodas.length;
+  var baseB = exactas ? miasTodas : mias;
   var barras = [5, 4, 3, 2, 1].map(function (e) {
-    var n = mias.filter(function (r) { return r.estrellas === e; }).length;
-    var pc = mias.length ? Math.round(n / mias.length * 100) : 0;
+    var n = baseB.filter(function (r) { return r.estrellas === e; }).length;
+    var pc = baseB.length ? Math.round(n / baseB.length * 100) : 0;
     /* la barra se llena con scaleX, asi que va la fraccion (0 a 1), no el % */
     return '<div class="bar"><span class="lvl">' + e + ' ★</span>'
-      + '<div class="track"><i style="--p:' + (pc / 100) + '"></i></div><b>' + Math.round(n / (mias.length || 1) * totalRs).toLocaleString('es-ES') + '</b></div>';
+      + '<div class="track"><i style="--p:' + (pc / 100) + '"></i></div><b>' + (exactas ? n : Math.round(n / (baseB.length || 1) * totalRs)).toLocaleString('es-ES') + '</b></div>';
   }).join('');
   /* SIN RESEÑAS REALES NO SE PINTA LA SECCION. En España inventar opiniones
      —o pintar cinco estrellas y un 4,3 sin tener ninguna— es practica

@@ -23,7 +23,7 @@
   (window.PRODUTOS || []).forEach(function (x) { if (x.id === 'desentupidor') P = x; });
   if (!P) return;
   function eur(n) { return n.toFixed(2).replace('.', ',') + ' €'; }
-  var K = P.packs;   /* [2, 4, 10] */
+  var K = P.packs;   /* [4, 6, 10] (James 03-12) */
   var TOP = typeof P.popular === 'number' ? P.popular : K.length - 1;
 
   /* escolher o pack no formulário da loja e descer até ele */
@@ -42,12 +42,24 @@
     }).join(' ');
   }
 
+  /* 03-12 James: nota em cima, mínimo 4,8 → média e número das opiniões de resenas-pt.js (igual a Espanha) */
+  function estrelas() {
+    var R = (window.RESENAS || []).filter(function (r) { return String(r.producto || '').toLowerCase() === 'desentupidor em pó'; });
+    if (!R.length || !P.notaArriba) return '';
+    var prom = R.reduce(function (s, r) { return s + (+r.estrellas || 0); }, 0) / R.length;
+    var llenas = Math.round(prom);
+    return '<a class="dp-nota dp-casc" style="--d:.05s" href="#resenas"><span class="dp-st" aria-hidden="true">'
+      + '★★★★★'.slice(0, llenas) + '<i>' + '★★★★★'.slice(llenas) + '</i></span>'
+      + '<b>' + prom.toFixed(1).replace('.', ',') + '</b><span>(' + R.length + ' opiniões)</span></a>';
+  }
+
   function heroi() {
     return '<section class="dp-hero" id="inicio">'
       + '<div class="dp-hero-foto">'
       +   '<img src="img/desentupidor-heroi.webp?v=1" alt="Frasco do desentupidor em pó junto ao ralo de um lava-loiça com a água a borbulhar" width="1000" height="1500" fetchpriority="high">'
       +   '<div class="dp-burbujas" aria-hidden="true"></div>'
       +   '<div class="dp-sobre">'
+      +     estrelas()
       +     '<span class="dp-rot dp-casc" style="--d:.1s">Oxigénio ativo · sem canalizador · sem soda cáustica</span>'
       +     '<h1 class="dp-h1">'
       +       '<span class="dp-ln">' + pal('O cano entupido,', 0.25) + '</span>'
@@ -83,7 +95,7 @@
       + '<div class="dp-wrap dp-compra-grid">'
       +   '<div class="dp-frasco-caja">'
       +     '<img src="img/desentupidor-frasco.webp?v=1" alt="Frasco do desentupidor em pó Sink &amp; Drain Cleaner" width="1000" height="1500">'
-      +     '<span class="dp-sello">Pack de 2, 4 ou 10</span>'
+      +     '<span class="dp-sello">Pack de 4, 6 ou 10</span>'
       +   '</div>'
       +   '<div class="dp-compra-txt">'
       +     '<span class="dp-rot">Desentupidor em pó</span>'
@@ -158,7 +170,7 @@
       + '<div class="dp-wrap">'
       +   '<span class="dp-rot">O que é</span>'
       +   '<h2 class="dp-h2">Não é soda cáustica: <em>é oxigénio ativo.</em></h2>'
-      +   '<p class="dp-sub">Em contacto com a água quente liberta pressão e calor controlados que soltam a gordura, o cabelo e os resíduos presos. Não é corrosivo, por isso não estraga canos de PVC, metal nem cobre, e não deixa o cheiro a químico dos desentupidores líquidos.</p>'
+      +   '<p class="dp-sub">Em contacto com a água quente liberta pressão e calor controlados que soltam a gordura, o cabelo e os resíduos presos. Foi pensado para os canos de PVC de casa e não deixa o cheiro a químico dos desentupidores líquidos.</p>'
       +   '<div class="dp-fichas">'
       +     '<figure class="dp-fi dp-rev"><div class="dp-fi-foto"><img src="img/desentupidor-cozinha.webp?v=1" alt="Antes e depois: lava-loiça sujo e com o ralo lento, e o mesmo lava-loiça limpo com a água a escoar" width="900" height="900" loading="lazy"><span class="dp-telon dp-t1"></span><span class="dp-telon dp-t2"></span></div>'
       +       '<figcaption><span class="dp-rot">Cozinha</span><b>De lento e com cheiro, a escoar de uma vez</b><p>A gordura endurece dentro do cano e um dia já não escoa nada. O oxigénio ativo solta-a sem arames e sem desmontar o sifão.</p></figcaption></figure>'
@@ -172,11 +184,11 @@
   function video() {
     return '<section class="dp-sec dp-video-sec">'
       + '<div class="dp-wrap">'
-      +   '<span class="dp-rot">Veja como funciona</span>'
-      +   '<h2 class="dp-h2">Deita, espera <em>e a água escoa.</em></h2>'
+      +   '<span class="dp-rot">Veja-o em ação</span>'
+      +   '<h2 class="dp-h2">Assim funciona <em>numa casa a sério.</em></h2>'
       +   '<div class="dp-video-caja dp-rev">'
-      +     '<video class="dp-video-prod" autoplay muted loop playsinline controls preload="metadata" poster="img/desentupidor-video-poster.webp?v=4">'
-      +       '<source src="img/desentupidor-video.mp4?v=4" type="video/mp4">'
+      +     '<video class="dp-video-prod" autoplay muted loop playsinline controls preload="metadata" poster="../img/desatascador-video-poster.webp?v=1">'
+      +       '<source src="../img/desatascador-video.mp4?v=1" type="video/mp4">'
       +     '</video>'
       +   '</div>'
       + '</div>'
@@ -186,7 +198,7 @@
   function compara() {
     var f = [
       ['Dissolve gordura, cabelo, papel e restos de comida', 'Sim', 'Mais ou menos'],
-      ['Seguro para PVC, metal e cobre', 'Sim', 'Não: são corrosivos'],
+      ['Atua nas paredes do cano', 'Sim', 'Não: descem pelo centro'],
       ['Tira o mau cheiro de raiz', 'Sim', 'Tapa-o um bocado'],
       ['Um frasco por ralo, guardado para a próxima', 'Sim', 'Acaba numa vez'],
     ];
@@ -247,6 +259,8 @@
     /* as secções da DRAINPRO, pela ordem do Chile, à frente de tudo */
     var antes = prod.firstElementChild;
     var arriba = nodos(heroi() + cifras());
+    /* 03-12 James: "el video también" + regra 02-12 "no me armes videos con fotos fijas" → sai o vídeo montado com fotos;
+       James 03-12 "El de España": vai o vídeo REAL de Espanha (../img/desatascador-video.mp4, letreiro "PAGO CONTRAENTREGA") */
     var abajo = nodos(passos() + cambio() + usos() + formula() + video() + compara());
     arriba.forEach(function (n) { prod.insertBefore(n, antes); });
     abajo.forEach(function (n) { prod.insertBefore(n, antes); });
@@ -267,7 +281,8 @@
     /* garantia + perguntas: depois das opiniões (como no Chile), ou antes do "com quem enviamos" se ainda não há opiniões */
     var gar = nodos(garantia())[0];
     var res = document.getElementById('resenas');
-    if (res && res.parentNode === prod) res.insertAdjacentElement('afterend', gar);
+    /* com opiniões: opiniões → promoção → garantia (James 11-11: a promoção logo depois das opiniões) */
+    if (res && res.parentNode === prod) (promoSec && res.nextElementSibling === promoSec ? promoSec : res).insertAdjacentElement('afterend', gar);
     else {
       /* sem opiniões: antes do "com quem enviamos" (ou do pedido), ao fim da página como no Chile */
       var ref = null;
