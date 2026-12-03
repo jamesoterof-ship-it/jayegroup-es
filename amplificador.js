@@ -21,6 +21,9 @@
 
   var QUIETO = false;
   try { QUIETO = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+  /* 03-12 ÁNGULO B (James: "Dale"): con ?b=1 en el enlace (anuncios del ángulo B) el héroe cambia de foto, título, intro y oferta:
+     "Para que tus padres vean el móvil en grande" (el anuncio que vende es el de regalo para los padres). Sin ?b=1 queda el de siempre. */
+  var B = false; try { B = /[?&]b=1(&|$)/.test(location.search); } catch (e) {}
 
   var PROD = (window.PRODUCTOS || []).filter(function (x) { return x.id === 'amplificador'; })[0] || {};
   var PK = PROD.packs || [];
@@ -74,15 +77,15 @@
       + '<div class="amp-heroe__fondo" aria-hidden="true"><span class="amp-blob amp-blob--a"></span><span class="amp-blob amp-blob--b"></span></div>'
       + '<a class="amp-valor" href="#resenas"><span class="amp-estr">' + new Array(6).join(S_ESTR) + '</span>'
       +   '<b>' + NOTA.toFixed(1).replace('.', ',') + '</b><span>' + CUANTAS + ' opiniones</span></a>'
-      + '<h1 class="amp-h1" data-letras>Tu móvil,<br><span class="amp-h1__b">en grande.</span></h1>'
-      + '<figure class="amp-heroe__foto" data-capa="1"><img src="img/amplificador-sola.webp?v=1" width="900" height="900" fetchpriority="high"'
-      +   ' alt="El amplificador de pantalla negro abierto, con la lente de 12 pulgadas levantada y el soporte del móvil detrás">'
+      + '<h1 class="amp-h1" data-letras>' + (B ? 'Para que tus padres' : 'Tu móvil,') + '<br><span class="amp-h1__b">' + (B ? 'vean el móvil en grande.' : 'en grande.') + '</span></h1>'
+      + '<figure class="amp-heroe__foto" data-capa="1"><img src="img/amplificador-' + (B ? 'abuelos' : 'sola') + '.webp?v=1" width="900" height="900" fetchpriority="high"'
+      +   ' alt="' + (B ? 'Una pareja mayor en el sofá viendo una película en grande en la lente de 12 pulgadas, con el móvil detrás' : 'El amplificador de pantalla negro abierto, con la lente de 12 pulgadas levantada y el soporte del móvil detrás') + '">'
       +   '<figcaption class="amp-sello" data-capa="3"><b>12"</b><span>de lente</span></figcaption>'
       +   '<span class="amp-vidrio amp-vidrio--a" data-capa="2">' + S_CAMION + '<span>Llega en 24-48 h</span></span>'
       +   '<span class="amp-vidrio amp-vidrio--b" data-capa="4">' + S_BILLETE + '<span>Pagas al recibir</span></span></figure>'
-      + '<p class="amp-intro">Pones el móvil detrás de la lente y ves el fútbol, las series y las videollamadas mucho más grandes. Sin pilas, sin cables, sin aplicaciones.</p>'
+      + '<p class="amp-intro">' + (B ? 'Tus padres ponen el móvil detrás de la lente y ven las videollamadas, las series y los mensajes mucho más grandes, sin sostener el móvil ni acercarlo a la cara. Lo montan ellos mismos: sin pilas, sin cables, sin aplicaciones.' : 'Pones el móvil detrás de la lente y ves el fútbol, las series y las videollamadas mucho más grandes. Sin pilas, sin cables, sin aplicaciones.') + '</p>'
       + '<div class="amp-oferta">'
-      +   '<p class="amp-oferta__tag">' + S_REGALO + '<span>2 amplificadores · para regalar</span></p>'
+      +   '<p class="amp-oferta__tag">' + S_REGALO + '<span>' + (B ? '2 amplificadores · uno para cada uno' : '2 amplificadores · para regalar') + '</span></p>'
       +   '<p class="amp-oferta__pr"><b>' + eur(DOS) + '</b><s>' + eur(UNO * 2) + '</s></p>'
       +   '<p class="amp-oferta__ya">o <b>' + eur(DOS_YA) + '</b> pagando ahora · entrega prioritaria en 14 h</p>'
       + '</div>'
