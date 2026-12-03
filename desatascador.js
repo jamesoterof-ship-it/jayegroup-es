@@ -172,7 +172,7 @@
       + '<div class="dp-wrap">'
       +   '<span class="dp-rot">Qué es</span>'
       +   '<h2 class="dp-h2">No es sosa cáustica: <em>es oxígeno activo.</em></h2>'
-      +   '<p class="dp-sub">Con el agua caliente libera presión y calor controlados que sueltan la grasa, el pelo y los residuos pegados. No es corrosivo, así que no estropea tuberías de PVC, metal ni cobre, y no deja el olor a químico de los desatascadores líquidos.</p>'
+      +   '<p class="dp-sub">Con el agua caliente libera presión y calor controlados que sueltan la grasa, el pelo y los residuos pegados. Está pensado para las tuberías de PVC de casa y no deja el olor a químico de los desatascadores líquidos.</p>'
       +   '<div class="dp-fichas">'
       +     '<figure class="dp-fi dp-rev"><div class="dp-fi-foto"><img src="img/desatascador-cocina.webp?v=1" alt="Antes y después: fregadero sucio y con el desagüe lento, y el mismo fregadero limpio con el agua bajando" width="900" height="900" loading="lazy"><span class="dp-telon dp-t1"></span><span class="dp-telon dp-t2"></span></div>'
       +       '<figcaption><span class="dp-rot">Cocina</span><b>De lento y con olor, a bajar de golpe</b><p>La grasa se endurece dentro de la tubería y un día ya no baja nada. El oxígeno activo la suelta sin alambres y sin desmontar el sifón.</p></figcaption></figure>'
@@ -201,7 +201,7 @@
   function compara() {
     var f = [
       ['Disuelve grasa, pelo, papel y restos de comida', 'Sí', 'Más o menos'],
-      ['Seguro para PVC, metal y cobre', 'Sí', 'No: son corrosivos'],
+      ['Actúa en las paredes de la tubería', 'Sí', 'No: bajan por el centro'],
       ['Quita el mal olor de raíz', 'Sí', 'Lo tapa un rato'],
       ['Un bote por desagüe, guardado para la próxima', 'Sí', 'Se acaba de una vez'],
     ];

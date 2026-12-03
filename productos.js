@@ -1398,12 +1398,12 @@ window.PRODUCTOS = [
     acento: '#22C8E6',
     botonAlt: '#FFD21F',
 
-    desc: 'El Desatascador en Polvo desatasca el fregadero, la ducha, el lavabo y el inodoro sin llamar al fontanero. Es oxígeno activo: con el agua caliente libera presión y calor controlados que sueltan la grasa, el pelo, el papel y los restos de comida pegados en la tubería. No es corrosivo, así que no estropea tuberías de PVC, metal ni cobre, y no deja el olor a químico de los desatascadores líquidos. Cada bote trae 110 g.',
+    desc: 'El Desatascador en Polvo desatasca el fregadero, la ducha, el lavabo y el inodoro sin llamar al fontanero. Es oxígeno activo: con el agua caliente libera presión y calor controlados que sueltan la grasa, el pelo, el papel y los restos de comida pegados en la tubería. Está pensado para las tuberías de PVC de casa y no deja el olor a químico de los desatascadores líquidos. Cada bote trae 110 g.',
 
     puntos: [
       'Desatasca en 20-30 minutos',
       'Oxígeno activo: sin sosa cáustica',
-      'Seguro para PVC, metal y cobre',
+      'Para tuberías de PVC',
       'Fregadero, ducha, lavabo e inodoro',
       'Quita el mal olor de raíz',
     ],
@@ -1413,7 +1413,7 @@ window.PRODUCTOS = [
     formulaSub: 'Lo que pasa cuando añades el agua caliente.',
     formula: [
       ['agua', 'Oxígeno activo', 'Con el agua caliente libera presión y calor que sueltan lo que está pegado.'],
-      ['escudo', 'No corrosivo', 'Seguro para tuberías de PVC, metal y cobre. No deforma el plástico.'],
+      ['escudo', 'Para tuberías de PVC', 'Las de casi todas las casas: no deforma el plástico.'],
       ['rayo', 'En 20 minutos', 'Echas, esperas y aclaras: el agua vuelve a bajar.'],
       ['casa', 'Para toda la casa', 'Cocina, ducha, lavabo e inodoro con el mismo polvo.'],
     ],
@@ -1421,13 +1421,14 @@ window.PRODUCTOS = [
     comparaTitulo: 'Contra los desatascadores líquidos',
     compara: [
       'Disuelve grasa, pelo, papel y restos de comida.',
-      'No es corrosivo: no estropea las tuberías.',
+      'Actúa dentro de la tubería, no solo por el centro.',
       'Un bote por desagüe, guardado para la próxima vez.',
     ],
 
     preguntas: [
       { q: '¿En cuánto tiempo desatasca?', a: 'En la mayoría de los casos el desagüe queda libre 20 a 30 minutos después de aplicarlo. Si el atasco es fuerte, repite la aplicación.' },
-      { q: '¿Estropea las tuberías?', a: 'No. No es corrosivo: es seguro para tuberías de PVC, metal y cobre. No deforma el plástico ni estropea las juntas.' },
+      /* 02-12: la etiqueta real del bote dice "Warning: This product is corrosive" → nada de "no corrosivo" ni "metal y cobre" (James "dale") */
+      { q: '¿Sirve para mis tuberías?', a: 'Está pensado para las tuberías de PVC, las de casi todas las casas: no deforma el plástico. No lo uses en tuberías de cobre o de metal antiguo. Usa guantes y evita el contacto con la piel y los ojos.' },
       { q: '¿Dónde lo puedo usar?', a: 'En el fregadero, el lavabo, la ducha, la bañera y el inodoro. Sirve para atascos de grasa, pelo, papel y restos de comida.' },
       { q: '¿Cómo se usa?', a: 'Echa de 50 a 100 g de polvo en el desagüe seco, añade una taza de agua caliente (unos 60 °C, sin hervir) y espera 20-30 minutos. Después aclara con agua del grifo.' },
       { q: '¿Cuánto rinde un bote?', a: 'Cada bote trae 110 g: da para una aplicación en un desagüe muy atascado o dos de mantenimiento. Por eso compensan los packs: un bote para cada desagüe de la casa y otros guardados para la próxima vez.' },
