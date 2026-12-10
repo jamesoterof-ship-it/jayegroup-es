@@ -139,7 +139,7 @@ window.TEXTOS = {
     ['GLS', 'Curier cu livrare la domiciliu'],
     ['Plata la livrare', 'Curierului, când aveți coletul în mână'],
     ['Transport gratuit', 'Fără costuri de livrare'],
-    ['30 de zile', 'Garanție de satisfacție'],
+    ['14 zile', 'Drept de retragere'],
   ],
 
   /* ---- ce vă garantăm ---- */
@@ -148,7 +148,7 @@ window.TEXTOS = {
   resDatos: [
     ['GLS', 'curier în toată România'],
     ['0 lei', 'costuri de transport'],
-    ['30', 'de zile garanție de satisfacție'],
+    ['14', 'zile pentru retragere'],
     ['0 lei', 'în avans: plătiți la livrare'],
   ],
 
@@ -156,12 +156,12 @@ window.TEXTOS = {
      En Rumania el derecho de desistimiento son 14 dias (OUG 34/2014) y la
      garantia legal de conformidad 2 años (OUG 140/2021). No hay Livro de
      Reclamações: las reclamaciones van a la ANPC. */
-  selloArriba: 'GARANȚIE DE',
-  selloAbajo: 'SATISFACȚIE',
+  selloArriba: 'GARANȚIA',
+  selloAbajo: 'PRODUSULUI',
   dias: 'ZILE',
   garTit: 'Cumpărați fără risc',
-  garTxt: 'Încercați liniștit: aveți <b>30 de zile garanție de satisfacție</b>. Dacă nu vă convinge, ne scrieți și vă dăm banii înapoi.',
-  garChips: ['30 de zile garanție', 'Transport gratuit', 'Plata la livrare'],
+  garTxt: 'Dacă produsul ajunge deteriorat, cu defect sau diferit de descriere, îl schimbăm sau vă returnăm banii, fără costuri. În plus, aveți <b>14 zile</b> de la livrare pentru a vă retrage din cumpărare, cu produsul nefolosit și în ambalajul original; costul returului este în sarcina dumneavoastră.',
+  garChips: ['Schimb sau retur', '14 zile pentru retragere', 'Plata la livrare'],
   garPie: 'Pentru garanție, scrieți-ne la ',
   garPie2: ' sau pe WhatsApp.',
   livroReclamacoes: false,

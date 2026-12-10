@@ -141,7 +141,7 @@ ahorras: 'Oszczędzasz ',
     ['InPost', 'Kurier z dostawą do domu'],
     ['Płatność przy odbiorze', 'Kurierowi, kiedy masz paczkę w ręku'],
     ['Darmowa dostawa', 'Bez kosztów przesyłki'],
-    ['30 dni', 'Gwarancja satysfakcji'],
+    ['14 dni', 'Prawo odstąpienia'],
   ],
 
   /* ---- ce vă garantăm ---- */
@@ -150,7 +150,7 @@ ahorras: 'Oszczędzasz ',
   resDatos: [
     ['InPost', 'kurier w całej Polsce'],
     ['0 zł', 'koszty dostawy'],
-    ['30', 'dni gwarancji satysfakcji'],
+    ['14', 'dni na odstąpienie od umowy'],
     ['0 zł', 'z góry: płacisz przy odbiorze'],
   ],
 
@@ -159,11 +159,11 @@ ahorras: 'Oszczędzasz ',
      garantia legal de conformidad 2 años (OUG 140/2021). No hay Livro de
      Reclamações: las reclamaciones van a la ANPC. */
   selloArriba: 'GWARANCJA',
-  selloAbajo: 'SATYSFAKCJI',
+  selloAbajo: 'PRODUKTU',
   dias: 'DNI',
   garTit: 'Kupuj bez ryzyka',
-  garTxt: 'Wypróbuj spokojnie: masz <b>30 dni gwarancji satysfakcji</b>. Jeśli Cię nie przekona, napisz do nas, a zwrócimy Ci pieniądze.',
-  garChips: ['30 dni gwarancji', 'Darmowa dostawa', 'Płatność przy odbiorze'],
+  garTxt: 'Jeśli produkt dotrze uszkodzony, wadliwy lub niezgodny z opisem, wymienimy go lub zwrócimy pieniądze bez kosztów. Dodatkowo masz <b>14 dni</b> od dostawy na odstąpienie od umowy, z produktem nieużywanym i w oryginalnym opakowaniu; koszt odesłania ponosi kupujący.',
+  garChips: ['Wymiana lub zwrot', '14 dni na odstąpienie', 'Płatność przy odbiorze'],
   garPie: 'W sprawie gwarancji napisz do nas na ',
   garPie2: ' lub na WhatsAppie.',
   livroReclamacoes: false,

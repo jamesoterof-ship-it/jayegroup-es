@@ -177,7 +177,7 @@ window.TEXTOS = {
   resDatos: [
     ['24-48 h', 'de entrega em Portugal continental'],
     ['0 €', 'de portes de envio'],
-    ['30', 'dias de garantia de satisfação'],
+    ['14', 'dias para desistir da compra'],
     ['2', 'formas de pagamento: na entrega ou já com cartão'],
   ],
   /* 28-10: para os produtos sem pagamento antecipado (caderno) a última fica esta */
@@ -187,12 +187,12 @@ window.TEXTOS = {
      Em Portugal o direito de livre resolução são 14 dias (Decreto-Lei 24/2014)
      e a garantia legal são 3 anos (Decreto-Lei 84/2021). E o Livro de
      Reclamações Eletrónico é OBRIGATÓRIO com ligação visível (Lei 144/2015). */
-  selloArriba: 'GARANTIA DE',
-  selloAbajo: 'SATISFAÇÃO',
+  selloArriba: 'GARANTIA',
+  selloAbajo: 'DO PRODUTO',
   dias: 'DIAS',
   garTit: 'Compra sem risco',
-  garTxt: 'Experimente com tranquilidade: tem <b>30 dias de garantia de satisfação</b>. Se não o convencer, escreva-nos e devolvemos-lhe o dinheiro.',
-  garChips: ['30 dias de garantia', 'Envio grátis', 'Paga na entrega'],
+  garTxt: 'Se a sua encomenda chegar danificada, com defeito ou diferente do descrito, trocamos ou devolvemos o dinheiro sem custos. Além disso, tem <b>14 dias</b> a contar da entrega para desistir da compra, com o produto sem uso e na embalagem original; o custo da devolução é por sua conta.',
+  garChips: ['Troca ou devolução', '14 dias para desistir', 'Paga na entrega'],
   garPie: 'Para usar a garantia basta escrever-nos para ',
   garPie2: ' ou por WhatsApp.',
   livroReclamacoes: true,

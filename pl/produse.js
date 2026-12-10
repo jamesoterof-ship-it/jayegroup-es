@@ -478,7 +478,7 @@ window.PRODUSE = [
       { q: 'Cât de lungă este?', a: 'Aproximativ 44 cm. Cântărește în jur de 250 de grame.' },
       { q: 'La ce folosește?', a: 'La spălatul mașinii, al roților, al curții, al terasei, al gardului sau al mobilierului de grădină, și la udat. Este pentru murdăria de zi cu zi.' },
       { q: 'Se potrivește la furtunul meu?', a: 'Se montează la capătul furtunului de grădină. Dacă aveți un furtun special și nu sunteți sigur, scrieți-ne pe WhatsApp înainte de comandă și vă spunem.' },
-      { q: 'Are garanție?', a: 'Da: 30 de zile garanție. Dacă ajunge deteriorat sau cu vreun defect, ne scrieți pe WhatsApp în primele 3 zile de la primire, cu o fotografie, și vi-l schimbăm.' },
+      { q: 'Czy jest gwarancja?', a: 'Tak. Jeśli produkt dotrze uszkodzony, wadliwy lub niezgodny z opisem, napisz do nas na WhatsApp w ciągu 3 dni od odbioru, ze zdjęciem, a wymienimy go lub zwrócimy pieniądze. Masz też 14 dni na odstąpienie od umowy.' },
     ],
 
     fotosResenas: [],
@@ -561,7 +561,7 @@ window.PRODUSE = [
       { q: 'Ce vine în cutie?', a: 'Ochelarii și o husă moale în care să îi păstrați. În pachetul de 2 sau de 3, fiecare pereche are husa ei.' },
       { q: 'Te obișnuiești greu cu ei?', a: 'Ca la toți ochelarii multifocali, în primele zile trebuie să vă obișnuiți să priviți prin partea de jos pentru citit și prin cea de sus pentru ce e departe. După aceea îi folosiți fără să vă gândiți.' },
       { q: 'De ce pachetul de 2?', a: 'Este cel mai ales: o pereche pentru acasă și alta pentru geantă sau mașină, sau o pereche pentru dumneavoastră și alta pentru partener.' },
-      { q: 'Și dacă nu mă conving?', a: 'Aveți 30 de zile garanție. Dacă ajung deteriorați sau cu vreun defect, ne scrieți pe WhatsApp în primele 3 zile de la primire, cu o fotografie, și vi-i schimbăm.' },
+      { q: 'A jeśli mnie nie przekona?', a: 'Masz 14 dni od dostawy na zwrot nieużywanego produktu w oryginalnym opakowaniu; koszt odesłania ponosi kupujący. Jeśli dotrze uszkodzony lub wadliwy, napisz do nas na WhatsApp w ciągu 3 dni, ze zdjęciem, a wymienimy go.' },
     ],
 
     fotosResenas: [],

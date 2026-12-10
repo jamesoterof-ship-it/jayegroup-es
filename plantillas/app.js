@@ -50,7 +50,7 @@ set("year", new Date().getFullYear());
 
 /* ---------- 3) Marquees ---------- */
 (function(){
-  var items = ["Calidad Premium","Envío Gratis 24/48 h","Pago Contra Reembolso","Satisfacción Garantizada","Envíos desde España"];
+  var items = ["Calidad Premium","Envío Gratis 24/48 h","Pago Contra Reembolso","Garantía de Producto","Envíos desde España"];
   var h = items.concat(items).map(function(t){return "<span>✦ "+t+"</span>";}).join("");
   html("mq1", h); html("mq2", h);
 })();

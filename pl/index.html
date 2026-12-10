@@ -1166,7 +1166,7 @@ window.jayePixel = (function () {
       </div>
 
       <div class="nos-sello" data-rv style="--d:.10s">
-        <svg viewBox="0 0 240 250" role="img" aria-label="30 dni gwarancji satysfakcji">
+        <svg viewBox="0 0 240 250" role="img" aria-label="Gwarancja produktu i 14 dni na odstąpienie">
           <defs>
             <linearGradient id="oroMetal" x1="0.12" y1="0" x2="0.72" y2="1">
               <stop offset="0"    stop-color="#FFF7DC"/>
@@ -1254,8 +1254,8 @@ window.jayePixel = (function () {
     <div class="nos-puntos">
       <div data-rv>
         <svg class="ic" viewBox="0 0 24 24"><path d="M12 2.7l8 3.4v6c0 4.6-3.3 8.2-8 9.2-4.7-1-8-4.6-8-9.2v-6z"/><path d="M8.6 12.2l2.4 2.4 4.6-4.8"/></svg>
-        <b>30 dni gwarancji</b>
-        <span>Jeśli Cię nie przekona, napisz do nas, a zwrócimy Ci pieniądze.</span>
+        <b>Gwarancja produktu</b>
+        <span>Jeśli dotrze uszkodzony lub niezgodny z opisem, wymienimy go lub zwrócimy pieniądze. Masz też 14 dni na odstąpienie od umowy.</span>
       </div>
       <div data-rv style="--d:.08s">
         <svg class="ic" viewBox="0 0 24 24"><path d="M2 7h11v9H2zM13 10h4.5l2.5 3v3h-7z"/><circle cx="6" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>
@@ -1413,7 +1413,7 @@ window.jayePixel = (function () {
     </div>
   </footer>
 
-<script src="produse.js?v=22"></script>
+<script src="produse.js?v=23"></script>
 <!-- 27-10 (hero negro): la foto del hero se pide APENAS se sabe qué producto es, no cuando termina de cargar ficha.js. -->
 <script>(function () {
   var id = window.__P || new URLSearchParams(location.search).get('p'); if (!id) return;
@@ -1422,7 +1422,7 @@ window.jayePixel = (function () {
 })();</script>
 <!-- RUMANIA: județe y codigo postal de 6 cifras, en vez de los distritos de Portugal. -->
 <script src="judete-ro.js?v=20"></script>
-<script src="textos-ro.js?v=24"></script>
+<script src="textos-ro.js?v=25"></script>
 <!-- Las opiniones reales de cada producto (las de España), traducidas al rumano. -->
 <script src="resenas-ro.js?v=20"></script>
 <script>/* 25-10 · TIENDA o FICHA (ver MODO_RO en <head>). La tienda carga lo mismo que la
@@ -1475,9 +1475,9 @@ window.URL_PEDIDO = window.URL_PEDIDO_RO || 'about:blank#pedido-polonia-sin-cone
     /* 25-10: la pistola de agua de Rumania (Dropi 56) usa el diseño de la ficha 'pistola' de España con sus textos */
     pistola: 'pistola.js?v=3' };
   window._cargaRO([
-    'ficha.js?v=23',
+    'ficha.js?v=24',
     '../lib/gsap.min.js', '../lib/ScrollTrigger.min.js', '../lib/countup.umd.js',
-    'efectos-ficha.js?v=23'
+    'efectos-ficha.js?v=24'
   ].concat(_jsRO[_pidRO] ? [_jsRO[_pidRO]] : []));
 }</script>
 
